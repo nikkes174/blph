@@ -661,6 +661,55 @@
             </div>
         </div>
 
+        <!-- Listing 05 -->
+        <div class="card-item group">
+            <div class="card-inner">
+                <div class="p-8 md:p-16 flex flex-col justify-between relative z-10 bg-[#0A0A0A]">
+                    <div>
+                        <div class="font-display text-4xl text-white/10 mb-6">05</div>
+
+                        <h3 class="font-display text-2xl md:text-4xl tracking-tighter mb-2 text-white">
+                            ИИ — генерация контента
+                        </h3>
+
+                        <span class="text-xs font-medium uppercase tracking-[0.15em] text-white/50">
+                            Создаём видеоконтент с помощью искусственного интеллекта — от идеи и визуальной концепции до готового ролика.
+                        </span>
+                    </div>
+
+                    <div class="max-w-xs">
+                        <ul class="text-sm font-light text-gray-400 leading-relaxed mb-8 space-y-2">
+                            <li>Создание кинематографических роликов</li>
+                            <li>Создание видеоконтента для социальных сетей</li>
+                            <li>Генерация рекламных и имиджевых видео</li>
+                            <li>Создание виртуальных персонажей и AI-аватаров</li>
+                            <li>Анимация изображений и генерация визуальных эффектов</li>
+                            <li>Создание видеопрезентаций продуктов и брендов</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="relative h-full overflow-hidden order-first md:order-last bg-black">
+                    {% set listing05_video_url = '' %}
+
+                    {% if listing05_video_url %}
+                        <video
+                            class="absolute inset-0 w-full h-full object-contain"
+                            src="{{ listing05_video_url }}"
+                            controls
+                            playsinline
+                            preload="metadata"
+                            aria-label="ИИ — генерация видеоконтента">
+                        </video>
+                    {% else %}
+                        <div class="absolute inset-0 flex items-center justify-center text-sm text-neutral-500">
+                            Видео скоро будет доступно
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
     </div>
 </section>
 
